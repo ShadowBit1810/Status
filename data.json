@@ -1,31 +1,5 @@
 {
-    "news": [
-        {
-            "title": "India, Canada end trade talks to cut tariffs, Carney says - DW.com",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2JKejlRYmMyaVVCVGd2eEwtaU1DVjlHSEJsVC1sTTdQVnB4OTZFWEdpaFduYXBZbW9VUTRnU2ljZUVNbi1IbFJEcFR1bU5qZ1UyZjE2NGZiY3ppekpCcG9rQmRzZkZMc0ZRNmsxZWVkN0ZfRFA5cV9rYmI3d3ViNHFlUUJTQU4zXzAzV1hQLXA5UGpZaVE?oc=5",
-            "date": "Sat, 12 Dec 2026 06:20:51 GMT"
-        },
-        {
-            "title": "Delimitation Vote Deepens Divisions Within the INDIA Alliance - Frontline Magazine",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dISkduY3ZadnNic0xRd1Z5dnB5N3hkOXhockVLLTlPaWhqaHJyZUlmRC1EVy1mUjJJam5VNi10eTBzM1BCeVBXSFNmMWY3WmV4bTRNaS1ETUV0ZXhoekhkeWhWYXRtckl5SHpBT3RIazhEZ2tzaG9EZ1lFeE9JTUhNSDBqd1VDSElYR1pWMFNoWFRQN29kNE0zTmZiRlg3WnFvUWp0SExaTUJUY3ZwakFDbld4c3lFcGtHRFRmXzNIUdIByAFBVV95cUxPQ1YtVEJ2S0E5TW8wak81TUJEZlNfU3BUdHJrVDBkbFNhenVDdGlFOGY2OGdwSThLc3h5cUpYTV9Mby1xbkNHUjlsMDlKUzVmTkRtMkYtbERORkpYVVhnaWQ0QzJIYmNpdjM1TWZFSF9CdWVZcHlmM3FQT2NsVmpveWg5NkxObFFfeUtwRW5FVE80aEhLWkFLcWY1M2s0djJ3SS1fV3ozWWgtSTc5YXNMb0pORXVkREFMRTYxeW1IVjlkNklGZEdwSg?oc=5",
-            "date": "Sat, 12 Dec 2026 06:05:07 GMT"
-        },
-        {
-            "title": "\"True colours of Congress are out\": BJP's Sudhanshu Trivedi slams Rajendra Pal Gautam and Tariq Hameed Karra over remarks on Jinnah and Muslim majority nations' ties with India - ANI News",
-            "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOVmh2U29TVXc5TTRUWTlwVjNYTzc2X09OTmNZWXI3a3oyZUtnUzlaU3h0TUp3ajU3RExxMXhjQXJqNkE5M3cyNU1vbXZiT2FVVHlLVUg1b2VXa3NfQjA3U1Nack1SWnkyMXdIalBWQV9YWXVUeGFkOTJ4bzhQTTlfRnJ6WjIzYWllbFRsR3ptU0dtVjBheWhIR0dDN0FFZDA2eHNxVkhHQWlGMTZsbDdxbElPU3hnVmFWOWhiQVR4OW5PdGV3blFSZzVuOTVpYXRRbHRkSzBYRGNZeksxRHZaSU1NU1RneG5wLVc4clM0LVVsMEZfNy0xTTlBV3NOZFE2aVRIM2pYNHJsTE1nb2oxcEJkanVzRHJDSVhJQWZFRTlxWmN4b18yM05zWl96T18wWUkyODFlOVFxQTY0dDlsTnlyOTcyeDEyMEs2N29sQ2RkUQ?oc=5",
-            "date": "Sun, 13 Dec 2026 16:27:00 GMT"
-        },
-        {
-            "title": "State of play - Telegraph India",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVGNfQWtOcjBSS3RXT0Jqb0dhMVhYRVU1OU5SODkzZXFSbjM1YmdfUmhzSjBhVEdBa3JRc2VVN3g0NHBwWlJyNU9Ea21GbWdYZnJucTNnOURJNWpNZU1fSFFPalphS0ptZzh1SWFuWXJqNE84a0kwd1NDT1VVWUdwU21keVNQWXkzdExLS0JMTXNxSXIwZU5aN9IBngFBVV95cUxPQlM0S1N4U3RCU0Q1SkN1WW80djNJWmdiRExCSzF2QjRBUlVwc1FDNVJBYUFxMi1oSUxHNlZJVVdfYTRpRDltbmFVdTlsUjlRWXlBdHM4ckUxczlSZm5SWGtyVE1vOVlvYTRra0tpa3JicWVJWktNTEkxbXZCc1NoXzFMOVdvcTBGREpOOThPQS1MRVJ4UWFncjdZQl9tQQ?oc=5",
-            "date": "Sat, 12 Dec 2026 02:57:20 GMT"
-        },
-        {
-            "title": "Why Is It Time to Usher In an Indian People\u2019s Front? - TheWire.in",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb2ROXzV6Y2tVdTFPa3lFcEJEYmlsVUlrUE9JQy0xeVZZam9MaFRSOUl2NEV1WndFVjJpWms4Zlh3VjFqOERPU1FmSldzWXZtRVZsUm13bDJjblREQlVXSHYzSWlUNDJORVg3dDEzcFdKOFlGbUFEd3l4cVFHUG9MNjA0S2JGYnhhMXNwanhLQm9NUdIBlwFBVV95cUxPR1Y4WC1JNlI1QXdRU3hpMmxOSkI2MFYyUk1ENldvU28xQnhoMVNoMlZNTGEtV2NubWpZcmJNNlY3WG5YbVRNNUtUQWJEWGdiMS1ua09zZTlxWFhNNDFRQzRqR3ZNUnlFSHZrWi1mbU9JdU9JUHJrdmIxMVI5amx6d1BYNlNIZG5xS3RKZG5kT1Fld3dlR0Q4?oc=5",
-            "date": "Sat, 12 Dec 2026 14:03:48 GMT"
-        }
-    ],
+    "news": [],
     "projects": [
         {
             "minister": "Ministry of Road Transport & Highways",
