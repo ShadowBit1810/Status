@@ -1,31 +1,5 @@
 {
-    "news": [
-        {
-            "title": "Politic: India Is Sitting on a Political Tinderbox of Modis Making - TheWire.in",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQemRtaEpUNnZZMEktdHZqdGZsMUVxZ05JaEFUVEM3bTBvMzJLRnlNMVg3NnRtRUxhM0xReXNfOTk4dlhDLVE4N1NtUzdma2NoX3M0Nm1uc3I3MmtENFM5MDVPajhmb2t5ZUd0ZG1Fb1d3ZDktZDRSb3UyOGZpTmtsTTBTVnNvai1zZGQweWd30gGgAUFVX3lxTE01RV9ScklvZDFZb0ZqWlpkTjFLRXdxbDlBdC1xTmwwekp4VEpRTlRpX2VaYk50Tlc1dU9TLXBDR3U0WFhIUUtoTG4tMi1nZ2w2VktvWEpuOXlJOVo2aWVQaGFBVERsYlRQenpyNU56UndaZGJvbTVDakQxRVZ1V1Z2NUx0QmFnd2JRZ2VXeDVtaERCZHR1TnI0ZDFkREFtOHo?oc=5",
-            "date": "Sun, 20 Dec 2026 06:27:16 GMT"
-        },
-        {
-            "title": "Tarique Rahman has a problem at home. Osman Hadi\u2019s anti-India politics still grips Bangladesh - ThePrint",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXVsN3VoTGpiazZsNURSVWNQRXRLWjYxcHN5NE9FTEw3emI5NTZzQmZxcTE5ZmVFZG5RU2ZTeHJXRDFLaHplbjFWQVU3TDdUS3BydHppTEItZmxEWW9uTTJUc3hjU3hlbTRxLUFIRFhpeF9OaEJYY09NV2ZjRVE4NEs1YXdmMjU2UzlTUEYxSEVUaXRvY1hsctIBngFBVV95cUxQTUVrQmR4SVJzTmNfUVVZX1Q3X0NIWkdkM0VjRWxlSndRUGhyM3I3S2pLU0I2RmFwTUNGWjBEYlhCWmVrWEI2RjdLb2c1eUFCMGhJZmFsSGFTa2I0WFFvOXBjbS1DTUNBWVc2TjFYemp4UmFiaG14NUJSTGs4NEo1WURNTTdHZ1dNOWFQUXJIdFIxUlNXUW10Wm1Rci1zZw?oc=5",
-            "date": "Mon, 21 Dec 2026 05:00:45 GMT"
-        },
-        {
-            "title": "\"We need more substantive information\": Tharoor criticises EAM Jaishankar's speech in LS - ANI News",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcTh0Y29YcWRVbUdRamFCSGlaOUx4OTlwblVpWnItbF9YZGNqTDRsVmFUNHZJbWFjY1VkQV9RM0oxY2VLaXdQdGhVWVFQTWtSN2lEV2xOM2ZfRmdpVXJ0MTUzUVh3RmI5SnBfaEFqY2V4b0l1aDNDOGlsQXpBclhVNzdUYk1rSk8wY1hhMkVqSXZCcnIyRVprUjU4WUZpcVZNd3JKaGhYQ2doQ1pKSG80Y2V5cmJzR1NRUEx5NzFvUnZrYmRNOGxqekhQT2hzeTUxaUQwM1F0QWN4S3JNNlE?oc=5",
-            "date": "Mon, 21 Dec 2026 10:38:00 GMT"
-        },
-        {
-            "title": "India bans foreigners and OCI holders from participating in anti-government protests - BBC",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFczFVQ3VsTk92V0s3TVBRS2t4dUstQ1dxd2hST0MxTC1TMnB0NlZjNVJYRmRpMHJwZ2h2dW9TMmFrMExJeVIxam1BYUFFQnpzVVV6dVN6LVhUTEk?oc=5",
-            "date": "Tue, 22 Dec 2026 07:46:08 GMT"
-        },
-        {
-            "title": "India bans \u2018overseas citizens\u2019, foreigners from antigovernment protests - Al Jazeera",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDlxNFpJV29ZM0FFeVN6RkZJb1d3LVlVM1hzWmk1NXhUWEdIOEFtQnlvWVA2dVByOVBHTjEwRDJXbnl5WXRJTHduNVdRQURZRlJCN2VRS1l4cmFzamhIWk9hMDVqaWgya2drUmcyY3pxaWF3ZTFPal92OW92bFVnYWljeWdtQTFHSWY5SlJ0cC1oQmU3cXZSSFVHQ3llZVBiVjI2cGdwcUFzbHp3RlJz0gG0AUFVX3lxTE5LZDZoMjBNdjlSLXBCRjFqYXFVX0lYY3lqb0t4aGxvVHBvTGcwV1gxTWN0LWlpRHRVaXBfSmlYcmY1MkpXZmpOckxVQWhuV2V5dlpnWmZhWEY2dmFySDhVUGRfLW9BTWpjSWI0cncxUlZ1V01NVHRPa01SYVZwQ3VjMF9MRkR1RnN6U0ZQc0FNTDVnQ21UU0xkNlRJYlpRTkJtYmJtYUVSTkpxUlQtVmJ5b2hjdA?oc=5",
-            "date": "Tue, 22 Dec 2026 12:15:56 GMT"
-        }
-    ],
+    "news": [],
     "projects": [
         {
             "minister": "Ministry of Road Transport & Highways",
